@@ -1,0 +1,24 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EB1AFinalMerits",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["overall_band", "narrative_summary", "top_priorities", "sustained_acclaim_note"],
+  "properties": {
+    "overall_band": { "type": "string", "enum": ["early", "developing", "competitive", "strong"] },
+    "narrative_summary": { "type": "string" },
+    "top_priorities": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "why"],
+        "properties": {
+          "title": { "type": "string" },
+          "why": { "type": "string" },
+          "criterion_key": { "type": "string" }
+        }
+      }
+    },
+    "sustained_acclaim_note": { "type": "string" }
+  }
+}

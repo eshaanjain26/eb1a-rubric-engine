@@ -1,0 +1,20 @@
+[
+  {
+    "criterion_key": "judging",
+    "strength_score": 45,
+    "met_likelihood": "possible",
+    "assessment": "Two completed, documented reviews in legitimate but modest venues. Evidence typically weighed here favors recurrence over a single instance.",
+    "evidence_assessment": [
+      {"evidence_id": "ev-001", "weight": "medium", "reason": "Documented PC membership with completion confirmation, single event."},
+      {"evidence_id": "ev-002", "weight": "medium", "reason": "One completed journal review, venue legitimacy documented."}
+    ],
+    "gaps": ["Only one venue per review type; no recurrence across years yet."],
+    "adjudicator_concerns": ["Adjudicators often question whether two isolated instances show sustained standing as a judge."],
+    "recommended_actions": [
+      {"action": "Seek a second PC or reviewer role for next year's cycle to establish recurrence.", "effort_weeks": 4, "impact": "medium"}
+    ],
+    "policy_citations": [
+      {"ref": "8 CFR 204.5(h)(3)(iv)", "quote": "Evidence of the alien's participation, either individually or on a panel, as a judge of the work of others."}
+    ]
+  }
+]
